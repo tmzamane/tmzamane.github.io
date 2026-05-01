@@ -87,6 +87,20 @@
         font-size: 20px;
         letter-spacing: -0.03em;
       }
+      /* Consistent border-radius for all elements */
+      .rounded-consistent {
+        border-radius: 20px;
+      }
+      .btn-rounded {
+        border-radius: 20px;
+      }
+      .avatar-img {
+        border-radius: 20px;
+        margin: 20px 0;
+      }
+      .avatar {
+        margin: 100px 0;
+      }
     </style>
   </head>
   <body>
@@ -113,7 +127,8 @@
         >
         <a
           href="#contact"
-          class="bg-white text-black px-5 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition"
+          class="bg-white text-black px-5 py-2 text-sm font-semibold hover:bg-gray-200 transition"
+          style="border-radius: 20px"
           >Contact</a
         >
       </div>
@@ -125,9 +140,25 @@
       class="h-screen flex flex-col justify-center items-center text-center px-6"
     >
       <div
-        class="inline-block px-4 py-1 rounded-full glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-6 uppercase"
+        class="inline-block px-4 py-1 glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-6 uppercase"
+        style="border-radius: 20px"
       >
         ✦ FULL STACK DEVELOPER ✦
+      </div>
+      <div class="avatar mb-6">
+        <img
+          src="images/profile-pic.jpg"
+          alt="Thabang Mzamane"
+          style="
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 20px;
+            border: 3px solid #60a5fa;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+          "
+        />
       </div>
       <h1 class="text-5xl md:text-8xl mb-6">
         Thabang <span class="gradient-text">Mzamane</span>
@@ -141,13 +172,15 @@
       <div class="mt-12 flex flex-wrap justify-center gap-4">
         <a
           href="#contact"
-          class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-full font-semibold transition"
+          class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 font-semibold transition"
+          style="border-radius: 20px"
         >
           Hire Me
         </a>
         <a
           href="#pricing"
-          class="glass px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition"
+          class="glass px-8 py-4 font-semibold hover:bg-white/10 transition"
+          style="border-radius: 20px"
         >
           View Pricing
         </a>
@@ -184,7 +217,8 @@
     <section id="services" class="max-w-7xl mx-auto px-8 py-32">
       <div class="text-center mb-16">
         <div
-          class="inline-block px-4 py-1 rounded-full glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          class="inline-block px-4 py-1 glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          style="border-radius: 20px"
         >
           What I Do
         </div>
@@ -227,7 +261,8 @@
     <section id="pricing" class="max-w-7xl mx-auto px-8 py-32">
       <div class="text-center mb-16">
         <div
-          class="inline-block px-4 py-1 rounded-full glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          class="inline-block px-4 py-1 glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          style="border-radius: 20px"
         >
           Investment
         </div>
@@ -239,7 +274,7 @@
         </p>
       </div>
       <div class="pricing-grid">
-        <div class="glass rounded-3xl p-8 pricing-card">
+        <div class="glass p-8 pricing-card" style="border-radius: 20px">
           <div>
             <h3 class="text-2xl mb-2">Starter</h3>
             <div class="text-4xl font-bold mt-4">R3,200</div>
@@ -257,12 +292,13 @@
           </div>
         </div>
         <div
-          class="glass rounded-3xl p-8 pricing-card"
-          style="border: 1px solid rgba(59, 130, 246, 0.4)"
+          class="glass p-8 pricing-card"
+          style="border-radius: 20px; border: 1px solid rgba(59, 130, 246, 0.4)"
         >
           <div>
             <div
-              class="inline-block bg-blue-600 text-white text-[10px] px-3 py-1 rounded-full mb-3 uppercase tracking-wide"
+              class="inline-block bg-blue-600 text-white text-[10px] px-3 py-1 mb-3 uppercase tracking-wide"
+              style="border-radius: 20px"
             >
               Most Popular
             </div>
@@ -282,7 +318,7 @@
             </ul>
           </div>
         </div>
-        <div class="glass rounded-3xl p-8 pricing-card">
+        <div class="glass p-8 pricing-card" style="border-radius: 20px">
           <div>
             <h3 class="text-2xl mb-2">Custom</h3>
             <div class="text-4xl font-bold mt-4">Quote</div>
@@ -306,7 +342,8 @@
     <section class="max-w-7xl mx-auto px-8 py-32">
       <div class="text-center mb-16">
         <div
-          class="inline-block px-4 py-1 rounded-full glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          class="inline-block px-4 py-1 glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          style="border-radius: 20px"
         >
           Support
         </div>
@@ -318,19 +355,19 @@
       <div class="mb-20">
         <h3 class="text-xl mb-8 text-center">Hosting Options</h3>
         <div class="grid md:grid-cols-3 gap-6">
-          <div class="glass p-6 rounded-2xl text-center">
+          <div class="glass p-6 text-center" style="border-radius: 20px">
             <i class="fas fa-rocket text-blue-500 text-2xl mb-3"></i>
             <p class="font-semibold">Basic Hosting</p>
             <p class="text-zinc-400 text-sm">cPanel • SSL • Email</p>
           </div>
-          <div class="glass p-6 rounded-2xl text-center">
+          <div class="glass p-6 text-center" style="border-radius: 20px">
             <i class="fas fa-cloud-upload-alt text-blue-500 text-2xl mb-3"></i>
             <p class="font-semibold">VPS Hosting</p>
             <p class="text-zinc-400 text-sm">
               Dedicated resources • Full control
             </p>
           </div>
-          <div class="glass p-6 rounded-2xl text-center">
+          <div class="glass p-6 text-center" style="border-radius: 20px">
             <i class="fas fa-handshake text-blue-500 text-2xl mb-3"></i>
             <p class="font-semibold">Your Own Hosting</p>
             <p class="text-zinc-400 text-sm">Free deployment assistance</p>
@@ -341,7 +378,7 @@
       <div>
         <h3 class="text-xl mb-8 text-center">Maintenance Plans</h3>
         <div class="grid md:grid-cols-3 gap-6">
-          <div class="text-center glass p-6 rounded-2xl">
+          <div class="text-center glass p-6" style="border-radius: 20px">
             <p class="text-lg font-bold">Basic Care</p>
             <p class="text-2xl font-bold text-blue-400 mt-2">R450</p>
             <p class="text-zinc-400 text-sm mb-3">/month</p>
@@ -350,8 +387,11 @@
             </p>
           </div>
           <div
-            class="text-center glass p-6 rounded-2xl"
-            style="border: 1px solid rgba(59, 130, 246, 0.3)"
+            class="text-center glass p-6"
+            style="
+              border-radius: 20px;
+              border: 1px solid rgba(59, 130, 246, 0.3);
+            "
           >
             <p class="text-lg font-bold">Professional</p>
             <p class="text-2xl font-bold text-blue-400 mt-2">R850</p>
@@ -360,7 +400,7 @@
               Weekly backups • SEO • Analytics • Priority
             </p>
           </div>
-          <div class="text-center glass p-6 rounded-2xl">
+          <div class="text-center glass p-6" style="border-radius: 20px">
             <p class="text-lg font-bold">Premium Care</p>
             <p class="text-2xl font-bold text-blue-400 mt-2">R1,500</p>
             <p class="text-zinc-400 text-sm mb-3">/month</p>
@@ -376,7 +416,8 @@
     <section id="work" class="max-w-4xl mx-auto px-8 py-32">
       <div class="text-center mb-16">
         <div
-          class="inline-block px-4 py-1 rounded-full glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          class="inline-block px-4 py-1 glass text-blue-400 text-[10px] font-bold tracking-[0.2em] mb-4 uppercase"
+          style="border-radius: 20px"
         >
           Proven Results
         </div>
@@ -392,7 +433,8 @@
             mobile-first SEO architecture.
           </p>
           <span
-            class="inline-block bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-xs"
+            class="inline-block bg-blue-600/20 text-blue-400 px-3 py-1 text-xs"
+            style="border-radius: 20px"
             >+45% Traffic Growth</span
           >
         </div>
@@ -403,7 +445,8 @@
             and custom post types.
           </p>
           <span
-            class="inline-block bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-xs"
+            class="inline-block bg-blue-600/20 text-blue-400 px-3 py-1 text-xs"
+            style="border-radius: 20px"
             >+60% User Engagement</span
           >
         </div>
@@ -414,7 +457,8 @@
             interactive filters.
           </p>
           <span
-            class="inline-block bg-blue-600/20 text-blue-400 px-3 py-1 rounded-full text-xs"
+            class="inline-block bg-blue-600/20 text-blue-400 px-3 py-1 text-xs"
+            style="border-radius: 20px"
             >-70% Reporting Time</span
           >
         </div>
@@ -427,15 +471,33 @@
         Tech <span class="gradient-text">Stack</span>
       </h3>
       <div class="flex flex-wrap justify-center gap-3">
-        <span class="glass px-5 py-2 rounded-full text-sm">PHP</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">MySQL</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">JavaScript</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">HTML/CSS</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">Bootstrap</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">REST API</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">Git</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">Linux</span>
-        <span class="glass px-5 py-2 rounded-full text-sm">Nginx</span>
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >PHP</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >MySQL</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >JavaScript</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >HTML/CSS</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >Bootstrap</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >REST API</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >Git</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >Linux</span
+        >
+        <span class="glass px-5 py-2 text-sm" style="border-radius: 20px"
+          >Nginx</span
+        >
       </div>
     </section>
 
@@ -443,7 +505,7 @@
 
     <!-- Contact Section -->
     <section id="contact" class="max-w-4xl mx-auto px-8 py-32 text-center">
-      <div class="glass rounded-3xl p-12">
+      <div class="glass p-12" style="border-radius: 20px">
         <i class="fas fa-paper-plane text-4xl text-blue-500 mb-4"></i>
         <h2 class="text-3xl md:text-4xl mb-4">
           Let's Build Something <span class="gradient-text">Great</span>
@@ -454,12 +516,14 @@
         <div class="flex flex-wrap justify-center gap-4">
           <a
             href="mailto:thabangmzamane@outlook.com"
-            class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-full font-semibold transition inline-flex items-center gap-2"
+            class="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 font-semibold transition inline-flex items-center gap-2"
+            style="border-radius: 20px"
             ><i class="fas fa-envelope"></i> Email Me</a
           >
           <a
             href="tel:0822965678"
-            class="glass px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition inline-flex items-center gap-2"
+            class="glass px-8 py-4 font-semibold hover:bg-white/10 transition inline-flex items-center gap-2"
+            style="border-radius: 20px"
             ><i class="fas fa-phone"></i> Call 082 296 5678</a
           >
         </div>
